@@ -32,7 +32,7 @@
 | 8 | Работа React-приложения с API | [practice-08](./practice-08/README.md) | **Выполнено** |
 | 9 | Создание собственного HTTP API на Express | [practice-09](./practice-09/README.md) | **Выполнено** |
 | 10 | Реализация операций изменения данных и интеграция с клиентом | [practice-10](./practice-10/README.md) | **Выполнено** |
-| 11 | Проектирование и создание базы данных PostgreSQL | [practice-11](./practice-11/README.md) | В планах |
-| 12 | Подключение API к базе данных | [practice-12](./practice-12/README.md) | В планах |
+| 11 | Проектирование и создание базы данных PostgreSQL | [practice-11](./practice-11/README.md) | **Выполнено** |
+| 12 | Подключение API к базе данных | [practice-12](./practice-12/README.md) | **Выполнено** |
 | 13 | Автоматизированное тестирование и проверка качества | [practice-13](./practice-13/README.md) | В планах |
 | 14 | Подготовка релиза и итоговая демонстрация приложения | [practice-14](./practice-14/README.md) | В планах |
